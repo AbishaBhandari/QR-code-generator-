@@ -2,15 +2,7 @@
 
 A tiny command-line tool that turns any text or URL into a QR code image — instantly, from your terminal.
 
-## Contents
 
-- [Features](#features)
-- [Installation](#installation)
-- [Usage](#usage)
-- [Options](#options)
-- [Project structure](#project-structure)
-- [Contributing](#contributing)
-- [License](#license)
 
 ## Features
 
